@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .app {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+  
+  input {
+    width: 80%;
+    padding: 8px;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    padding: 8px 15px;
+    border: none;
+    background: #0077ff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .weather {
+    display: none;
+    margin-top: 15px;
+  }
+  
+  .weather img {
+    width: 64px;
+  }
+  
+  .info {
+    text-align: left;
+    margin-top: 10px;
+  }
+  
+  #error {
+    color: red;
+    margin-top: 10px;
+  }
+  
